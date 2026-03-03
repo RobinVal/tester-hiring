@@ -1,0 +1,13 @@
+{
+  "profile": {
+    "nickname": "TesterAutomat",
+    "bio": "TestingBio",
+    "dateOfBirth": "1990-05-15",
+    "country": "DE",
+    "city": "Hamburg"
+  },
+  "account": {
+    "email": "user@test.com",
+    "password": "Password123"
+  }
+}
